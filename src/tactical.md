@@ -13,7 +13,7 @@ heroLead: >-
   Dynamic allocations between global growth and defensive assets as risk environments migrate from fragile to resilient.
 ---
 
-Windham’s Tactical Portfolios aim to reduce drawdown severity in adverse markets while preserving participation in constructive environments—shifting exposures as signals evolve.
+Windham’s Tactical Portfolios aim to reduce drawdown severity in adverse markets while preserving participation in constructive environments, shifting exposures as signals evolve.
 
 ## Participate globally with disciplined risk control.
 
@@ -59,9 +59,9 @@ Monitor transitions and rebalance when environments change.
 
 ### Risk environments
 
-**Fragile** — drawdown‑prone episodes with concentrated risk.  
-**Neutral** — average growth outcomes with moderate factor overlap.  
-**Resilient** — constructive growth episodes with diffuse risk sources.
+**Fragile:** drawdown‑prone episodes with concentrated risk.  
+**Neutral:** average growth outcomes with moderate factor overlap.  
+**Resilient:** constructive growth episodes with diffuse risk sources.
 
 ### Risk signals
 

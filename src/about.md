@@ -7,7 +7,7 @@ eleventyNavigation:
   order: 2
 heroEyebrow: Firm
 heroTitle: About Us
-heroLead: Windham combines investment management, portfolio solutions technology through Windham Labs, and affiliated advisory capabilities—with a longstanding focus on risk-based research.
+heroLead: Windham combines investment management, portfolio solutions technology through Windham Labs, and affiliated advisory capabilities, with a longstanding focus on risk-based research.
 ---
 
 Windham has three core businesses: its investment management business, which comprises its asset allocation, risk premia, liquid private equity, and risk-controlled ESG products; its portfolio solutions software business, which is distributed through [Windham Labs]({{ metadata.windhamLabs }}); and its investment advisory business through its affiliation with State Street Associates.
@@ -16,7 +16,7 @@ Throughout its history, Windham has focused on risk-based research. Its principa
 
 ## 30+ years of excellence
 
-Windham remains committed to advancing the science and practice of investment management—striving to deliver strong products and high-quality service.
+Windham remains committed to advancing the science and practice of investment management, striving to deliver strong products and high-quality service.
 
 ### Timeline
 

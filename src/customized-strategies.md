@@ -10,10 +10,10 @@ eleventyNavigation:
 heroEyebrow: Strategies
 heroTitle: Customized strategies
 heroLead: >-
-  Tailored constructions for exposures, objectives, and risk preferences uncovered through disciplined discovery—not one-size sleeves.
+  Tailored constructions for exposures, objectives, and risk preferences uncovered through disciplined discovery, not one-size sleeves.
 ---
 
-Not all investors share the same objectives or tolerate identical risk budgets—and legacy portfolios often bundle exposures stakeholders prefer to diversify, hedge, or replace methodically.
+Not all investors share the same objectives or tolerate identical risk budgets, and legacy portfolios often bundle exposures stakeholders prefer to diversify, hedge, or replace methodically.
 
 ## Portfolio solutions aligned to how you actually invest.
 

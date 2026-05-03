@@ -15,7 +15,7 @@ heroLead: >-
 
 <div>
 
-Use the coordinates below—or email inquiries directly—to start a conversation. For privacy‑policy questions unrelated to advisory relationships, reach out through the dedicated mailbox noted on Windham’s **Privacy Policy** page.
+Use the coordinates below, or email inquiries directly, to start a conversation. For privacy‑policy questions unrelated to advisory relationships, reach out through the dedicated mailbox noted on Windham’s **Privacy Policy** page.
 
 **Phone:** [{{ metadata.phone }}](tel:+16174193900)  
 **Email:** [{{ metadata.email }}](mailto:{{ metadata.email }})  
@@ -38,7 +38,7 @@ Use the coordinates below—or email inquiries directly—to start a conversatio
 </p>
 
 <p style="margin-top:1rem;font-size:0.95rem;color:var(--muted)">
-For regulatory PDFs—including Form&nbsp;ADV disclosures—please visit the footer link labelled <strong>Windham's Form&nbsp;ADV</strong> on any primary marketing page.</p>
+For regulatory PDFs, including Form&nbsp;ADV disclosures, please visit the footer link labelled <strong>Windham's Form&nbsp;ADV</strong> on any primary marketing page.</p>
 
 </div>
 

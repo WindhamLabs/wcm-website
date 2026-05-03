@@ -9,9 +9,9 @@ heroLead: >-
   Describes information practices for Windham’s public websites. Advisory relationships rely on separate materials.
 ---
 
-Windham Capital Management, LLC (“Windham”) respects your privacy and is committed to collecting, maintaining, and using personal data responsibly. This Privacy Policy (together with any documents referenced here) outlines how Windham collects and uses information when you browse **windhamcapital&#46;com** and **windhamlabs&#46;com**. Visiting other websites through outbound links subjects you to their respective policies—in each case rely on disclosures published by those operators.
+Windham Capital Management, LLC (“Windham”) respects your privacy and is committed to collecting, maintaining, and using personal data responsibly. This Privacy Policy (together with any documents referenced here) outlines how Windham collects and uses information when you browse **windhamcapital&#46;com** and **windhamlabs&#46;com**. Visiting other websites through outbound links subjects you to their respective policies; in each case, rely on disclosures published by those operators.
 
-Separate privacy materials govern advisory client relationships—including private funds and wealth management onboarding documents.
+Separate privacy materials govern advisory client relationships, including private funds and wealth management onboarding documents.
 
 Windham may update this Policy; an updated version will appear on this page.
 
@@ -25,7 +25,7 @@ Email **[{{ metadata.communicationsEmail }}](mailto:{{ metadata.communicationsEm
 
 ### Automatic collection
 
-You may browse much of the site without submitting Personal Data. Technical information—browser type, operating system signals, IP address, navigation patterns—may be logged automatically to administer the site, monitor security, and improve usability.
+You may browse much of the site without submitting Personal Data. Technical information, including browser type, operating system signals, IP address, and navigation patterns, may be logged automatically to administer the site, monitor security, and improve usability.
 
 ### Cookies
 
@@ -33,7 +33,7 @@ Windham uses cookies consistent with industry norms. You may decline cookies if 
 
 ### Information you submit
 
-Personal Data is collected when you voluntarily submit it—for example when subscribing to mailing lists, registering for events, or requesting information. Categories may include name, employer, title, contact details, event-related notes, and other information you choose to provide. Windham processes such data for the purpose for which it was collected.
+Personal Data is collected when you voluntarily submit it (for example, when subscribing to mailing lists, registering for events, or requesting information). Categories may include name, employer, title, contact details, event-related notes, and other information you choose to provide. Windham processes such data for the purpose for which it was collected.
 
 ### Security
 

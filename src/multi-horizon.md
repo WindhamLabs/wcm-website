@@ -77,11 +77,11 @@ Apply Full-Scale Optimization to construct portfolios that best satisfy a realis
 
 ### Opportunity set
 
-**Growth assets** capture economic growth—for example US equities, non‑US equities, and emerging‑markets equities.
+**Growth assets** capture economic growth: for example, US equities, non‑US equities, and emerging‑markets equities.
 
-**Defensive assets** help guard against adverse shocks—for example cash equivalents, Treasury bonds, and high‑grade corporate bonds.
+**Defensive assets** help guard against adverse shocks: for example, cash equivalents, Treasury bonds, and high‑grade corporate bonds.
 
-**Opportunistic assets** can benefit from long‑term trends—including ESG‑qualified exposures, commodities, and opportunistic sectors.
+**Opportunistic assets** can benefit from long‑term trends, including ESG‑qualified exposures, commodities, and opportunistic sectors.
 
 <h2 style="margin-top:2rem">Talk with us about Multi‑Horizon Portfolios</h2>
 

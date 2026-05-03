@@ -10,7 +10,7 @@ eleventyNavigation:
 heroEyebrow: Strategies
 heroTitle: Risk Premia strategies
 heroLead: >-
-  Access diversified sources of systematic return spanning equities, rates, commodities, and currencies—with disciplined neutrality around broad market beta.
+  Access diversified sources of systematic return spanning equities, rates, commodities, and currencies, with disciplined neutrality around broad market beta.
 ---
 
 Windham’s Risk Premia strategies seek to harvest compensation for bearing well‑defined factor risks while maintaining market neutrality. Offerings include a diversified multi‑asset implementation and a commodity‑focused sleeve for investors seeking targeted exposure.
@@ -68,10 +68,10 @@ Manage rolls, liquidity, and expression as markets evolve.
 
 ### Suite
 
-**Risk Premia Diversified** — multi‑asset, multi‑premium implementation  
-**Risk Premia Commodities** — commodities‑centric expression  
+**Risk Premia Diversified:** multi‑asset, multi‑premium implementation  
+**Risk Premia Commodities:** commodities‑centric expression  
 
-Investments are subject to risks, including loss of principal. Commodity exposures may entail additional volatility. These materials are illustrative—not an offer or solicitation.
+Investments are subject to risks, including loss of principal. Commodity exposures may entail additional volatility. These materials are illustrative, not an offer or solicitation.
 
 <h2 style="margin-top:2rem">Discuss Risk Premia</h2>
 

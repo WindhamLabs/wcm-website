@@ -7,7 +7,7 @@ eleventyNavigation:
   order: 50
 heroEyebrow: Research
 heroTitle: Windham Insights
-heroLead: Reading resources for teams that care about durable frameworks—not marketing spin.
+heroLead: Reading resources for teams that care about durable frameworks, not marketing spin.
 ---
 
 [Windham Labs]({{ metadata.windhamLabs }}index.html) is Windham’s technology and research affiliate, helping allocators worldwide pair modern portfolio theory with production-grade tooling.

@@ -10,14 +10,14 @@ eleventyNavigation:
 heroEyebrow: Strategies
 heroTitle: ESG Risk‑Scaling Portfolios
 heroLead: >-
-  Sustainability preferences are reshaping portfolios. Windham applies its risk‑scaling toolkit to global ESG assets—seeking protection in deep drawdowns while remaining competitive in calmer regimes.
+  Sustainability preferences are reshaping portfolios. Windham applies its risk‑scaling toolkit to global ESG assets, seeking protection in deep drawdowns while remaining competitive in calmer regimes.
 ---
 
 Windham recognizes the shift to sustainable investing and has developed strategies that apply its risk‑scaling process to ESG assets. Windham’s ESG Risk‑Scaling Portfolios are designed to deliver meaningful protection during significant market drawdowns while remaining competitive when conditions are less adverse.
 
 ## Invest responsibly with dynamic risk control.
 
-The portfolios shift among three components allocated to global ESG assets—each calibrated for fragile, neutral, or resilient risk environments.
+The portfolios shift among three components allocated to global ESG assets, each calibrated for fragile, neutral, or resilient risk environments.
 
 ### Investment process
 
@@ -73,11 +73,11 @@ Conditions associated with above‑average growth returns with risk dispersed ac
 
 ### Risk concentration
 
-Windham measures risk concentration with the Absorption Ratio—the fraction of variability across equity sector returns explained by a tight group of underlying factors.
+Windham measures risk concentration with the Absorption Ratio: the fraction of variability across equity sector returns explained by a tight group of underlying factors.
 
 ### Risk similarity
 
-Windham measures similarity to historically threatening regimes using statistical distance—considering both return magnitudes and co‑occurrence.
+Windham measures similarity to historically threatening regimes using statistical distance, considering both return magnitudes and co‑occurrence.
 
 <h2 style="margin-top:2rem">Discuss ESG risk‑scaling with our team</h2>
 

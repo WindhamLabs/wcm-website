@@ -7,8 +7,8 @@
     --accent-soft: rgba(201, 169, 98, 0.12);
     --border: rgba(232, 238, 244, 0.12);
     --max: 68rem;
-    --font: 'Source Serif 4', 'Georgia', 'Times New Roman', serif;
-    --sans: 'DM Sans', system-ui, sans-serif;
+    --font: 'Cormorant Garamond', 'Georgia', 'Times New Roman', serif;
+    --sans: 'Mulish', system-ui, sans-serif;
 }
 
 *,

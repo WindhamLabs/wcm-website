@@ -6,7 +6,7 @@ Marketing site built with [Eleventy](https://www.11ty.dev/). Content is authored
 
 ```bash
 npm ci
-npm start           # browse http://localhost:8080 — auto-rebuild
+npm start           # browse http://localhost:8080; auto-rebuild
 npm run build       # write ./dist for production/preview uploads
 ```
 

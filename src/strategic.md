@@ -10,10 +10,10 @@ eleventyNavigation:
 heroEyebrow: Strategies
 heroTitle: Strategic Portfolios
 heroLead: >-
-  Core portfolios built for efficient global diversification—with tilts toward defensiveness when proprietary risk signals indicate fragility.
+  Core portfolios built for efficient global diversification, with tilts toward defensiveness when proprietary risk signals indicate fragility.
 ---
 
-Windham’s Strategic Portfolios are designed to deliver efficient diversification across global assets—intended as a durable core sleeve. Stable risk emerges from diversification and disciplined tilts toward defensive assets when regimes appear fragile.
+Windham’s Strategic Portfolios are designed to deliver efficient diversification across global assets, intended as a durable core sleeve. Stable risk emerges from diversification and disciplined tilts toward defensive assets when regimes appear fragile.
 
 ## Built for efficient diversification in your core sleeve.
 
@@ -51,7 +51,7 @@ Continuously evaluate signals and reposition toward defensiveness when fragility
 
 ### Risk signals
 
-Windham measures risk concentration with the Absorption Ratio and risk similarity via statistical distance to historical stress episodes—in each case stressing both magnitude and co‑movement.
+Windham measures risk concentration with the Absorption Ratio and risk similarity via statistical distance to historical stress episodes, in each case stressing both magnitude and co‑movement.
 
 ### Lineup
 

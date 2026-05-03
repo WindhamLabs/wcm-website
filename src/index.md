@@ -42,7 +42,7 @@ Armed with innovative research and proprietary risk management, Windham creates 
 
 <div class="card">
 <h3>Strategic Portfolios</h3>
-<p>Offer a stable risk profile by investing efficiently in a wide range of global assets—built for efficient diversification in a core sleeve.</p>
+<p>Offer a stable risk profile by investing efficiently in a wide range of global assets, built for efficient diversification in a core sleeve.</p>
 <a class="btn btn--primary" href="{{ '/strategic/' | url }}">Learn more</a>
 </div>
 

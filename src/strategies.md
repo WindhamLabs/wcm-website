@@ -16,13 +16,13 @@ heroLead: Windham offers strategies spanning multi-horizon risk management, ESG-
 
 <div class="card">
 <h3>Multi-Horizon Portfolios</h3>
-<p>Manage risks that arise suddenly alongside those that emerge slowly over many years—built with an eye toward both shocks and secular drifts.</p>
+<p>Manage risks that arise suddenly alongside those that emerge slowly over many years, built with an eye toward both shocks and secular drifts.</p>
 <a class="btn btn--primary" href="{{ '/multi-horizon/' | url }}">Learn more</a>
 </div>
 
 <div class="card">
 <h3>ESG Risk-Scaling Portfolios</h3>
-<p>Risk-managed solutions for sustainable-oriented investing—with dynamic exposures across fragile, neutral, and resilient environments.</p>
+<p>Risk-managed solutions for sustainable-oriented investing, with dynamic exposures across fragile, neutral, and resilient environments.</p>
 <a class="btn btn--primary" href="{{ '/esg-risk-scaling/' | url }}">Learn more</a>
 </div>
 
@@ -34,7 +34,7 @@ heroLead: Windham offers strategies spanning multi-horizon risk management, ESG-
 
 <div class="card">
 <h3>Strategic Portfolios</h3>
-<p>Stable risk profiles and efficient diversification across global assets—with tilts toward defensiveness when signals indicate fragility.</p>
+<p>Stable risk profiles and efficient diversification across global assets, with tilts toward defensiveness when signals indicate fragility.</p>
 <a class="btn btn--primary" href="{{ '/strategic/' | url }}">Learn more</a>
 </div>
 
