@@ -8,12 +8,24 @@ eleventyNavigation:
   parent: Strategies
   order: 5
 heroEyebrow: Strategies
-heroTitle: Tactical Portfolios
+heroTitle: Tactical<br>Portfolios
 heroLead: >-
   Dynamic allocations between global growth and defensive assets as risk environments migrate from fragile to resilient.
 ---
 
+<div class="strategy-showcase strategy-showcase--flip">
+
+<figure class="strategy-showcase__figure">
+<img src="{{ '/assets/img/tactical-icon.png' | url }}" width="320" height="293" loading="lazy" decoding="async" alt="Illustration of tactical growth and defensive allocation design.">
+</figure>
+
+<div class="strategy-showcase__intro">
+
 Windham’s Tactical Portfolios aim to reduce drawdown severity in adverse markets while preserving participation in constructive environments, shifting exposures as signals evolve.
+
+</div>
+
+</div>
 
 ## Participate globally with disciplined risk control.
 

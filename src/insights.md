@@ -5,6 +5,9 @@ permalink: /insights/
 eleventyNavigation:
   key: Insights
   order: 50
+heroClass: hero--center
+heroImage: /assets/img/windham-insights-books.avif
+heroImageAlt: Shelves of research and finance books illustrating Windham’s research heritage.
 heroEyebrow: Research
 heroTitle: Windham Insights
 heroLead: Reading resources for teams that care about durable frameworks, not marketing spin.

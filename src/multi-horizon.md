@@ -8,12 +8,24 @@ eleventyNavigation:
   parent: Strategies
   order: 1
 heroEyebrow: Strategies
-heroTitle: Multi-Horizon Portfolios
+heroTitle: Multi-Horizon<br>Portfolios
 heroLead: >-
   Investors care about short-run outcomes because acute losses can disrupt spending plans; they also care about long-run cumulative outcomes because they affect future wellbeing.
 ---
 
+<div class="strategy-showcase">
+
+<figure class="strategy-showcase__figure">
+<img src="{{ '/assets/img/multi-horizon-icon.png' | url }}" width="320" height="290" loading="lazy" decoding="async" alt="Illustration of multi-horizon portfolio design across investment horizons.">
+</figure>
+
+<div class="strategy-showcase__intro">
+
 Windham addresses these dual concerns by recognizing risks that occur at different frequencies and by assessing investor preferences rigorously.
+
+</div>
+
+</div>
 
 ## Windham’s Multi-Horizon Portfolios match complex preferences with complex realities.
 

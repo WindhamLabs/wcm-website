@@ -9,17 +9,34 @@
   <link rel="icon" href="{{ '/favicon.png' | url }}" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Mulish:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Mulish:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/styles.css' | url }}">
 </head>
-<body>
+<body{% if bodyClass or (eleventyNavigation and eleventyNavigation.parent == 'Strategies') %} class="{% if bodyClass %}{{ bodyClass }}{% endif %}{% if eleventyNavigation and eleventyNavigation.parent == 'Strategies' %}{{ ' page-strategy' if bodyClass else 'page-strategy' }}{% endif %}"{% endif %}>
   {% include "header.njk" %}
   <main id="main">
-    {% if hero %}
-      <section class="hero{% if heroClass %} {{ heroClass }}{% endif %}" aria-labelledby="hero-title">
-        {% if heroEyebrow %}<p class="hero__eyebrow">{{ heroEyebrow }}</p>{% endif %}
-        <h1 id="hero-title">{{ heroTitle }}</h1>
-        {% if heroLead %}<p class="hero__lead">{{ heroLead }}</p>{% endif %}
+    {% set hero_stack = heroTitle and heroImage and heroImageDisplay == 'stacked' %}
+    {% if hero_stack %}
+      <section class="hero hero--stacked-photo">
+        <div class="hero__bound">
+          <img class="hero__stacked-img" src="{{ heroImage | url }}" alt="{{ heroImageAlt }}" width="980" height="440" decoding="async" fetchpriority="high">
+        </div>
+      </section>
+      <section class="hero hero--stacked-copy{% if heroClass %} {{ heroClass }}{% endif %}" aria-labelledby="hero-title">
+        <div class="hero__inner">
+          {% if heroEyebrow %}<p class="hero__eyebrow">{{ heroEyebrow }}</p>{% endif %}
+          <h1 id="hero-title">{{ heroTitle | safe }}</h1>
+          {% if heroLead %}<p class="hero__lead">{{ heroLead }}</p>{% endif %}
+        </div>
+      </section>
+    {% elif heroTitle %}
+      <section class="hero{% if heroClass %} {{ heroClass }}{% endif %}{% if heroImage %} hero--photo{% endif %}"{% if heroImage %} style="--hero-bg: url('{{ heroImage | url }}');"{% endif %} aria-labelledby="hero-title">
+        {% if heroImage and heroImageAlt %}<span class="sr-only">{{ heroImageAlt }}</span>{% endif %}
+        <div class="hero__inner">
+          {% if heroEyebrow %}<p class="hero__eyebrow">{{ heroEyebrow }}</p>{% endif %}
+          <h1 id="hero-title">{{ heroTitle | safe }}</h1>
+          {% if heroLead %}<p class="hero__lead">{{ heroLead }}</p>{% endif %}
+        </div>
       </section>
     {% endif %}
     <article class="content">

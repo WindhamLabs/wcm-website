@@ -8,12 +8,24 @@ eleventyNavigation:
   parent: Strategies
   order: 4
 heroEyebrow: Strategies
-heroTitle: Strategic Portfolios
+heroTitle: Strategic<br>Portfolios
 heroLead: >-
   Core portfolios built for efficient global diversification, with tilts toward defensiveness when proprietary risk signals indicate fragility.
 ---
 
+<div class="strategy-showcase strategy-showcase--flip">
+
+<figure class="strategy-showcase__figure">
+<img src="{{ '/assets/img/strategic-icon.png' | url }}" width="320" height="299" loading="lazy" decoding="async" alt="Illustration of strategic core diversification and defensive tilts.">
+</figure>
+
+<div class="strategy-showcase__intro">
+
 Windham’s Strategic Portfolios are designed to deliver efficient diversification across global assets, intended as a durable core sleeve. Stable risk emerges from diversification and disciplined tilts toward defensive assets when regimes appear fragile.
+
+</div>
+
+</div>
 
 ## Built for efficient diversification in your core sleeve.
 

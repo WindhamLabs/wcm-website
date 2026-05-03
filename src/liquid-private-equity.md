@@ -8,12 +8,24 @@ eleventyNavigation:
   parent: Strategies
   order: 3
 heroEyebrow: Strategies
-heroTitle: Liquid Private Equity Portfolio
+heroTitle: Liquid Private Equity<br>Portfolio
 heroLead: >-
   Pursue exposures informed by private equity sector tilts, with daily liquidity executed through diversified public ETFs.
 ---
 
+<div class="strategy-showcase">
+
+<figure class="strategy-showcase__figure">
+<img src="{{ '/assets/img/liquid-pe-icon.png' | url }}" width="320" height="290" loading="lazy" decoding="async" alt="Illustration of liquid private-equity-style sector mapping.">
+</figure>
+
+<div class="strategy-showcase__intro">
+
 Windham’s Liquid Private Equity Portfolio seeks to match sector exposures characteristic of private equity funds by allocating to public equity sector ETFs. Allocations stem from measuring co‑movement between the State Street Private Equity Index and public equity sectors.
+
+</div>
+
+</div>
 
 ## Capture a meaningful component of the private equity premium while preserving liquidity.
 

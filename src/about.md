@@ -5,6 +5,9 @@ permalink: /about/
 eleventyNavigation:
   key: About
   order: 2
+heroClass: hero--center
+heroImage: /assets/img/about-chairs.avif
+heroImageAlt: Conference chairs in a Windham meeting room.
 heroEyebrow: Firm
 heroTitle: About Us
 heroLead: Windham combines investment management, portfolio solutions technology through Windham Labs, and affiliated advisory capabilities, with a longstanding focus on risk-based research.

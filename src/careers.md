@@ -5,6 +5,9 @@ permalink: /careers/
 eleventyNavigation:
   key: Careers
   order: 60
+heroClass: hero--center
+heroImage: /assets/img/careers-img.avif
+heroImageAlt: Windham teammates collaborating in the office environment.
 heroEyebrow: Join us
 heroTitle: Careers
 heroLead: >-

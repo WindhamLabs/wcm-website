@@ -8,12 +8,24 @@ eleventyNavigation:
   parent: Strategies
   order: 2
 heroEyebrow: Strategies
-heroTitle: ESG Risk‑Scaling Portfolios
+heroTitle: ESG Risk‑Scaling<br>Portfolios
 heroLead: >-
   Sustainability preferences are reshaping portfolios. Windham applies its risk‑scaling toolkit to global ESG assets, seeking protection in deep drawdowns while remaining competitive in calmer regimes.
 ---
 
+<div class="strategy-showcase strategy-showcase--flip">
+
+<figure class="strategy-showcase__figure">
+<img src="{{ '/assets/img/esg-risk-scaling-icon.png' | url }}" width="320" height="304" loading="lazy" decoding="async" alt="Illustration of ESG-oriented risk scaling across market environments.">
+</figure>
+
+<div class="strategy-showcase__intro">
+
 Windham recognizes the shift to sustainable investing and has developed strategies that apply its risk‑scaling process to ESG assets. Windham’s ESG Risk‑Scaling Portfolios are designed to deliver meaningful protection during significant market drawdowns while remaining competitive when conditions are less adverse.
+
+</div>
+
+</div>
 
 ## Invest responsibly with dynamic risk control.
 

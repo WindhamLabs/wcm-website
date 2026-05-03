@@ -5,6 +5,7 @@ permalink: /contact/
 eleventyNavigation:
   key: Contact
   order: 99
+heroClass: hero--center
 heroEyebrow: Connect
 heroTitle: Contact Windham
 heroLead: >-
