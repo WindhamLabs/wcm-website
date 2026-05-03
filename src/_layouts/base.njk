@@ -1,0 +1,45 @@
+{% set canonical = metadata.url %}
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{% if title %}{{ title }} | {% endif %}{{ metadata.title }}</title>
+  <meta name="description" content="{{ description | default(metadata.description) }}">
+  <link rel="icon" href="{{ '/favicon.png' | url }}" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/styles.css' | url }}">
+</head>
+<body>
+  {% include "header.njk" %}
+  <main id="main">
+    {% if hero %}
+      <section class="hero{% if heroClass %} {{ heroClass }}{% endif %}" aria-labelledby="hero-title">
+        {% if heroEyebrow %}<p class="hero__eyebrow">{{ heroEyebrow }}</p>{% endif %}
+        <h1 id="hero-title">{{ heroTitle }}</h1>
+        {% if heroLead %}<p class="hero__lead">{{ heroLead }}</p>{% endif %}
+      </section>
+    {% endif %}
+    <article class="content">
+      {{ content | safe }}
+    </article>
+  </main>
+  {% if hideDisclosure != true %}
+  {% include "disclosure.njk" %}
+  {% endif %}
+  {% include "footer.njk" %}
+  <script>
+    (function () {
+      var btn = document.querySelector('[data-nav-toggle]');
+      if (!btn) return;
+      btn.addEventListener('click', function () {
+        document.body.classList.toggle('nav-open');
+        var expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!expanded));
+      });
+    })();
+  </script>
+</body>
+</html>
