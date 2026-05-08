@@ -1,62 +1,94 @@
-{% set canonical = metadata.url %}
+{%- set navPages = collections.all | eleventyNavigation -%}
+{%- set heroLayoutResolved = heroLayout -%}
+{%- if not heroLayoutResolved -%}
+{%- if heroImage -%}
+{%- set heroLayoutResolved = 'setheight' -%}
+{%- else -%}
+{%- set heroLayoutResolved = 'text' -%}
+{%- endif -%}
+{%- endif -%}
+{%- set headerAbsolute = (heroLayoutResolved == 'fullscreen') -%}
+{%- set heroBandMods = '' -%}
+{%- if heroClass == 'hero--center' -%}
+{%- set heroBandMods = ' wcm-page-hero--center' -%}
+{%- elif heroClass == 'hero--strategies-hub' -%}
+{%- set heroBandMods = ' wcm-page-hero--strategies-hub' -%}
+{%- endif -%}
 <!DOCTYPE html>
 <html lang="en-us">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if title %}{{ title }} | {% endif %}{{ metadata.title }}</title>
   <meta name="description" content="{{ description | default(metadata.description) }}">
-  <link rel="icon" href="{{ '/favicon.png' | url }}" type="image/png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Mulish:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/assets/css/styles.css' | url }}">
+  <link rel="icon" href="{{ '/favicon.png' | url }}" type="image/png" sizes="32x32">
+  <link rel="shortcut icon" href="{{ '/favicon.png' | url }}" type="image/png">
+  <link rel="apple-touch-icon" href="{{ '/favicon.png' | url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/wcm-hero.css' | url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/windham-supplement.css' | url }}">
 </head>
-<body{% if bodyClass or (eleventyNavigation and eleventyNavigation.parent == 'Strategies') %} class="{% if bodyClass %}{{ bodyClass }}{% endif %}{% if eleventyNavigation and eleventyNavigation.parent == 'Strategies' %}{{ ' page-strategy' if bodyClass else 'page-strategy' }}{% endif %}"{% endif %}>
-  {% include "header.njk" %}
-  <main id="main">
-    {% set hero_stack = heroTitle and heroImage and heroImageDisplay == 'stacked' %}
-    {% if hero_stack %}
-      <section class="hero hero--stacked-photo">
-        <div class="hero__bound">
-          <img class="hero__stacked-img" src="{{ heroImage | url }}" alt="{{ heroImageAlt }}" width="980" height="440" decoding="async" fetchpriority="high">
+<body class="page{% if bodyClass %} {{ bodyClass }}{% endif %}{% if eleventyNavigation and eleventyNavigation.parent == 'Strategies' %} page-strategy{% endif %}">
+  {% include "main-menu-mobile.njk" %}
+  <div id="wrapper" class="wrapper">
+    {% include "header.njk" %}
+    <main id="main">
+      {% if heroLayoutResolved == 'fullscreen' and heroImage and heroTitle %}
+        <section aria-labelledby="hero-title">
+          {% include "hero-fullscreen.njk" %}
+        </section>
+      {% elif heroLayoutResolved == 'setheight' and heroImage and heroTitle %}
+        <section aria-labelledby="hero-title">
+          {% include "hero-setheight.njk" %}
+        </section>
+      {% elif heroTitle %}
+        <section class="wcm-page-hero{{ heroBandMods }}" aria-labelledby="hero-title">
+          <div class="container">
+            <div class="hero-text">
+              {% if heroEyebrow %}<span class="hero-section">{{ heroEyebrow }}</span>{% endif %}
+              <h1 id="hero-title">{{ heroTitle | safe }}</h1>
+              {% if heroLead %}<p>{{ heroLead }}</p>{% endif %}
+            </div>
+          </div>
+        </section>
+      {% endif %}
+
+      {% if postHeroStrip %}
+      <div class="strip bg-cover bg-position-top bg-overlay" style="background-image: url('{{ postHeroStrip.image | url }}');">
+        <div class="container pt-17 pb-17">
+          <div class="row">
+            <div class="col-12 col-md-6 offset-md-6">
+              <h2 class="text-primary text-capitalize">{{ postHeroStrip.title }}</h2>
+              {% if postHeroStrip.html %}
+              <p>{{ postHeroStrip.html | safe }}</p>
+              {% else %}
+              <p>{{ postHeroStrip.text }}</p>
+              {% endif %}
+              {% if postHeroStrip.buttonText and postHeroStrip.buttonHref %}
+              <a class="button" href="{{ postHeroStrip.buttonHref | url }}">{{ postHeroStrip.buttonText }}</a>
+              {% endif %}
+            </div>
+          </div>
         </div>
-      </section>
-      <section class="hero hero--stacked-copy{% if heroClass %} {{ heroClass }}{% endif %}" aria-labelledby="hero-title">
-        <div class="hero__inner">
-          {% if heroEyebrow %}<p class="hero__eyebrow">{{ heroEyebrow }}</p>{% endif %}
-          <h1 id="hero-title">{{ heroTitle | safe }}</h1>
-          {% if heroLead %}<p class="hero__lead">{{ heroLead }}</p>{% endif %}
-        </div>
-      </section>
-    {% elif heroTitle %}
-      <section class="hero{% if heroClass %} {{ heroClass }}{% endif %}{% if heroImage %} hero--photo{% endif %}"{% if heroImage %} style="--hero-bg: url('{{ heroImage | url }}');"{% endif %} aria-labelledby="hero-title">
-        {% if heroImage and heroImageAlt %}<span class="sr-only">{{ heroImageAlt }}</span>{% endif %}
-        <div class="hero__inner">
-          {% if heroEyebrow %}<p class="hero__eyebrow">{{ heroEyebrow }}</p>{% endif %}
-          <h1 id="hero-title">{{ heroTitle | safe }}</h1>
-          {% if heroLead %}<p class="hero__lead">{{ heroLead }}</p>{% endif %}
-        </div>
-      </section>
-    {% endif %}
-    <article class="content">
+      </div>
+      {% endif %}
+
+      {% if bodyClass == 'page-home' %}
       {{ content | safe }}
-    </article>
-  </main>
+      {% else %}
+      <div id="content-start" class="container pt-4 pt-md-10 pb-4 pb-md-10">
+        <article class="content wcm-prose">
+          {{ content | safe }}
+        </article>
+      </div>
+      {% endif %}
+    </main>
+  </div>
   {% if hideDisclosure != true %}
   {% include "disclosure.njk" %}
   {% endif %}
   {% include "footer.njk" %}
-  <script>
-    (function () {
-      var btn = document.querySelector('[data-nav-toggle]');
-      if (!btn) return;
-      btn.addEventListener('click', function () {
-        document.body.classList.toggle('nav-open');
-        var expanded = btn.getAttribute('aria-expanded') === 'true';
-        btn.setAttribute('aria-expanded', String(!expanded));
-      });
-    })();
-  </script>
+  {% include "sub-footer.njk" %}
+  <script src="{{ '/assets/js/hero-theme-nav.js' | url }}" defer></script>
 </body>
 </html>

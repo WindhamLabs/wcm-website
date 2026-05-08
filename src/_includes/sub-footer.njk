@@ -1,0 +1,25 @@
+<div class="sub-footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-12">
+        <div class="sub-footer-inner">
+          {% if metadata.phone or metadata.email %}
+          <ul class="sub-footer-contact">
+            {% if metadata.phone %}
+            <li><strong>Phone: </strong><a href="tel:+16174193900">{{ metadata.phone }}</a></li>
+            {% endif %}
+            {% if metadata.email %}
+            <li><strong>Email: </strong><a href="mailto:{{ metadata.email }}">{{ metadata.email }}</a></li>
+            {% endif %}
+          </ul>
+          {% endif %}
+          {% if metadata.addressLine1 %}
+          <ul class="sub-footer-address">
+            <li>{{ metadata.addressLine1 }}, {{ metadata.addressLine2 }}</li>
+          </ul>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

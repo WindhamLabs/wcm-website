@@ -1,0 +1,236 @@
+// Windham layout tweaks on top of Hugo Hero port
+
+.hero-image.hero-image--static-header {
+  padding-top: 0;
+}
+
+.header .container {
+  padding-left: max(0.25rem, env(safe-area-inset-left, 0px));
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  flex: 0 1 auto;
+}
+
+.header-brand-link {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  min-width: 0;
+  text-decoration: none;
+  color: inherit;
+
+  &:hover,
+  &:focus-visible {
+    text-decoration: none;
+  }
+
+  &:hover .header-wordmark,
+  &:focus-visible .header-wordmark {
+    color: darken($primary, 6%);
+  }
+}
+
+.header-wordmark {
+  font-family: $font-family-base;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: $primary;
+  line-height: 1.2;
+  white-space: nowrap;
+  margin-left: -0.65rem;
+
+  @include media-breakpoint-up(md) {
+    font-size: 0.8125rem;
+    letter-spacing: 0.12em;
+  }
+}
+
+.header-brand .logo img,
+.header-brand .logo-mobile img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 36px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.main-menu > ul > li.has-sub {
+  position: relative;
+
+  > ul.main-menu-sub {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 100%;
+    min-width: 14rem;
+    margin: 0;
+    padding: 0.35rem 0;
+    list-style: none;
+    background: #ffffff;
+    border: 1px solid rgba(44, 45, 47, 0.12);
+    border-radius: 6px;
+    box-shadow: 0 14px 42px rgba(15, 40, 70, 0.07);
+    z-index: 200;
+
+    > li {
+      list-style: none;
+
+      > a {
+        display: block;
+        padding: 0.4rem 1rem;
+        text-transform: none;
+        font-weight: 500;
+        font-size: 0.875rem;
+        color: $primary !important;
+        background: transparent !important;
+
+        &:hover {
+          background: rgba(26, 73, 114, 0.08) !important;
+          color: $primary !important;
+          text-decoration: none;
+        }
+
+        span {
+          display: inline;
+        }
+      }
+
+      &.active > a {
+        background: rgba(26, 73, 114, 0.12) !important;
+        font-weight: 600;
+      }
+    }
+  }
+
+  &:hover > ul.main-menu-sub,
+  &:focus-within > ul.main-menu-sub {
+    display: block;
+  }
+}
+
+.main-menu > ul > li.has-sub:hover > a,
+.main-menu > ul > li.has-sub:focus-within > a {
+  background: $primary;
+  color: #ffffff !important;
+}
+
+.main-menu-mobile ul ul {
+  margin-top: 0.35rem;
+  padding-left: 0;
+  list-style: none;
+
+  li a {
+    font-size: 1.25rem !important;
+    opacity: 0.92;
+  }
+}
+
+.wcm-page-hero {
+  padding: 2.75rem 1.5rem 2.25rem;
+  border-bottom: 1px solid rgba(44, 45, 47, 0.12);
+  margin-bottom: 0;
+  background: linear-gradient(180deg, #ffffff 0%, #fafaf8 100%);
+}
+
+.wcm-page-hero.wcm-page-hero--center {
+  text-align: center;
+
+  .hero-text {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+
+  h1 {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  p {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 52ch;
+  }
+}
+
+.wcm-page-hero.wcm-page-hero--strategies-hub {
+  text-align: center;
+  padding-bottom: 2rem;
+
+  .hero-section {
+    display: none;
+  }
+
+  h1 {
+    font-family: $font-family-base;
+    font-weight: 300;
+    font-size: clamp(1.3125rem, 2.8vw, 1.75rem);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #000000;
+    max-width: none;
+    line-height: 1.22;
+  }
+
+  p {
+    max-width: 46rem;
+    font-size: 0.875rem;
+    line-height: 1.62;
+    color: rgb(12, 23, 33);
+  }
+}
+
+.strip.bg-overlay p a {
+  color: $primary;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+
+  &:hover,
+  &:focus-visible {
+    color: darken($primary, 6%);
+  }
+}
+
+body.page-strategy .wcm-page-hero:not(.wcm-page-hero--strategies-hub) {
+  text-align: left;
+  background: linear-gradient(180deg, #ffffff 0%, #fafaf8 100%);
+
+  .hero-section {
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: $primary;
+    margin-bottom: 0.35rem;
+    display: block;
+  }
+
+  h1 {
+    font-family: $font-family-heading;
+    font-size: clamp(2.85rem, 7.2vw, 4.5rem);
+    font-weight: 600;
+    line-height: 1.08;
+    max-width: none;
+    color: rgb(4, 84, 156);
+  }
+
+  p {
+    font-size: 1.125rem;
+    line-height: 1.5;
+    text-align: justify;
+    max-width: 58rem;
+    color: rgb(78, 78, 78);
+
+    @media (max-width: 719px) {
+      text-align: left;
+    }
+  }
+}

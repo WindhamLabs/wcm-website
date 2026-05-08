@@ -1,0 +1,14 @@
+<ul>
+{% for item in navPages %}
+  <li>
+    <a href="{{ item.url | url }}"><span>{{ item.title }}</span></a>
+    {% if item.children and item.children.length %}
+    <ul>
+      {% for child in item.children %}
+      <li><a href="{{ child.url | url }}"><span>{{ child.title }}</span></a></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </li>
+{% endfor %}
+</ul>

@@ -1,0 +1,16 @@
+<ul>
+{% for item in navPages %}
+  <li class="menu-item-{{ item.key | lower | replace(' ', '-') }}{% if item.children and item.children.length %} has-sub{% endif %}{% if item | windhamNavItemActive(page.url) %} active{% endif %}">
+    <a href="{{ item.url | url }}"><span>{{ item.title }}</span></a>
+    {% if item.children and item.children.length %}
+    <ul class="main-menu-sub">
+      {% for child in item.children %}
+      <li class="{% if child.url == page.url %}active{% endif %}">
+        <a href="{{ child.url | url }}"><span>{{ child.title }}</span></a>
+      </li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </li>
+{% endfor %}
+</ul>

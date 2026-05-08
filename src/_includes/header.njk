@@ -1,32 +1,23 @@
-{# Primary navigation rendered from eleventyNavigation #}
-{% set navPages = collections.all | eleventyNavigation %}
-<header class="site-header">
-  <div class="site-header__inner">
-    <a class="brand" href="{{ '/' | url }}">
-      <img class="brand__logo" src="{{ '/assets/img/logo-windham.png' | url }}" alt="Windham Capital Management" width="176" height="162">
-      <span class="sr-only">{{ metadata.title }}</span>
-      <span class="brand__text" aria-hidden="true">Windham Capital Management</span>
-    </a>
-    <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
-      Menu
+<div class="header{% if headerAbsolute %} header-absolute{% endif %}">
+  <div class="container">
+    <div class="header-brand">
+      <a class="header-brand-link" href="{{ '/' | url }}">
+        <div class="logo">
+          <img height="26" width="96" alt="" src="{{ '/assets/img/logo-windham.png' | url }}" decoding="async">
+        </div>
+        <div class="logo-mobile">
+          <img height="22" width="81" alt="" src="{{ '/assets/img/logo-windham.png' | url }}" decoding="async">
+        </div>
+        <span class="header-wordmark">Windham Capital Management</span>
+      </a>
+    </div>
+    <div id="main-menu" class="main-menu">
+      {% include "nav-desktop.njk" %}
+    </div>
+    <button id="toggle-main-menu-mobile" class="hamburger hamburger--slider" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-menu-mobile">
+      <span class="hamburger-box">
+        <span class="hamburger-inner"></span>
+      </span>
     </button>
-    <nav id="site-nav" class="nav" aria-label="Primary">
-      <ul class="nav-list">
-        {% for item in navPages %}
-          <li class="nav-item{% if item.url == page.url %} nav-item--active{% endif %}{% if item.children and item.children.length %} nav-item--has-sub{% endif %}">
-            <a href="{{ item.url | url }}">{{ item.title }}</a>
-            {% if item.children and item.children.length %}
-              <ul class="nav-sub">
-                {% for child in item.children %}
-                  <li class="{% if child.url == page.url %}nav-item--active{% endif %}">
-                    <a href="{{ child.url | url }}">{{ child.title }}</a>
-                  </li>
-                {% endfor %}
-              </ul>
-            {% endif %}
-          </li>
-        {% endfor %}
-      </ul>
-    </nav>
   </div>
-</header>
+</div>

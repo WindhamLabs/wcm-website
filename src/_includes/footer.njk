@@ -1,10 +1,18 @@
-<footer class="site-footer">
-  <div class="site-footer__inner">
-    <p>&copy; {% yearNow %} {{ metadata.title }}. All rights reserved.</p>
-    <nav aria-label="Legal">
-      <a href="{{ '/privacy-policy/' | url }}">Privacy Policy</a>
-      <a href="{{ '/legal-disclosures/' | url }}">Legal Disclosures</a>
-      <a href="{{ metadata.linkedin }}" rel="noopener noreferrer">LinkedIn</a>
-    </nav>
+<div class="footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-12">
+        <div class="footer-inner">
+          <ul class="footer-menu">
+            <li><a href="{{ '/' | url }}">Home</a></li>
+            <li><a href="{{ '/contact/' | url }}">Contact</a></li>
+            <li><a href="{{ '/privacy-policy/' | url }}">Privacy Policy</a></li>
+            <li><a href="{{ '/legal-disclosures/' | url }}">Legal Disclosures</a></li>
+            <li><a href="{{ metadata.linkedin }}" rel="noopener noreferrer">LinkedIn</a></li>
+            <li class="copyright">&copy; {% yearNow %} {{ metadata.title }}</li>
+          </ul>
+        </div>
+      </div>
+    </div>
   </div>
-</footer>
+</div>
