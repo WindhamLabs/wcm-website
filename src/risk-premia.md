@@ -8,39 +8,80 @@ eleventyNavigation:
   parent: Strategies
   order: 6
 heroEyebrow: Strategies
-heroTitle: Risk Premia<br>strategies
+heroTitle: Risk Premia<br>Strategies
 heroLead: >-
-  Access diversified sources of systematic return spanning equities, rates, commodities, and currencies, with disciplined neutrality around broad market beta.
+  Windham’s Risk Premia strategies seek to capture systematic sources of return associated with global risk factors while preserving market neutrality.
+ctaName: Risk Premia strategies
 ---
 
 <div class="strategy-showcase">
 
 <figure class="strategy-showcase__figure">
-<img src="{{ '/assets/img/risk-premia-icon.png' | url }}" width="320" height="297" loading="lazy" decoding="async" alt="Illustration of diversified risk premia building blocks across asset classes.">
+<img src="{{ '/assets/img/risk-premia-icon.png' | url }}" width="320" height="297" loading="lazy" decoding="async" alt="">
 </figure>
 
 <div class="strategy-showcase__intro">
 
-Windham’s Risk Premia strategies seek to harvest compensation for bearing well‑defined factor risks while maintaining market neutrality. Offerings include a diversified multi‑asset implementation and a commodity‑focused sleeve for investors seeking targeted exposure.
+Windham’s Risk Premia strategies are built to capture systematic sources of return associated with global risk factors while preserving market neutrality. Windham offers an optimally diversified risk premia fund that is invested in global risk factors across equities, fixed income securities, commodities, and currencies. Windham also offers a commodity-focused fund for investors who seek a customized exposure to this asset class.
 
 </div>
 
 </div>
 
-## Systematic return sources, expressed with neutrality.
+## Built to capture systematic sources of return from global risk factors.
+
+<div class="process-steps">
+
+<div class="process-step">
+
+#### Equities
 
 <div class="risk-tags">
 <span>Size</span>
 <span>Value</span>
 <span>Momentum</span>
 <span>Emerging markets</span>
-<span>Rates momentum</span>
-<span>Credit</span>
-<span>Currency carry &amp; momentum</span>
-<span>Commodity momentum &amp; relative value</span>
 </div>
 
-### Investment process
+</div>
+
+<div class="process-step">
+
+#### Fixed income
+
+<div class="risk-tags">
+<span>Rates momentum</span>
+<span>Credit</span>
+</div>
+
+</div>
+
+<div class="process-step">
+
+#### Currencies
+
+<div class="risk-tags">
+<span>Momentum</span>
+<span>Carry</span>
+</div>
+
+</div>
+
+<div class="process-step">
+
+#### Commodities
+
+<div class="risk-tags">
+<span>Momentum</span>
+<span>Relative value</span>
+<span>Roll yield</span>
+</div>
+
+</div>
+
+</div>
+
+## Investment process
 
 <div class="process-steps">
 
@@ -48,7 +89,7 @@ Windham’s Risk Premia strategies seek to harvest compensation for bearing well
 
 #### Identify
 
-Identify a diversified opportunity set of premia spanning asset classes.
+Identify a diversified opportunity set of risk premia.
 
 </div>
 
@@ -56,7 +97,7 @@ Identify a diversified opportunity set of premia spanning asset classes.
 
 #### Select
 
-Select instruments that express each premium efficiently.
+Select investment instruments to capture risk premia.
 
 </div>
 
@@ -64,7 +105,7 @@ Select instruments that express each premium efficiently.
 
 #### Determine
 
-Determine cross‑premium weights consistent with mandate risk budgets.
+Determine optimal allocations across risk premia to achieve target risk profile.
 
 </div>
 
@@ -72,19 +113,17 @@ Determine cross‑premium weights consistent with mandate risk budgets.
 
 #### Manage
 
-Manage rolls, liquidity, and expression as markets evolve.
+Manage exposures by monitoring return patterns and tenor of investment instruments.
 
 </div>
 
 </div>
 
-### Suite
+## Strategies
 
-**Risk Premia Diversified:** multi‑asset, multi‑premium implementation  
-**Risk Premia Commodities:** commodities‑centric expression  
+<div class="risk-tags">
+<span>Risk Premia Diversified</span>
+<span>Risk Premia Commodities</span>
+</div>
 
-Investments are subject to risks, including loss of principal. Commodity exposures may entail additional volatility. These materials are illustrative, not an offer or solicitation.
-
-<h2 style="margin-top:2rem">Discuss Risk Premia</h2>
-
-<p><a class="btn btn--primary" href="{{ '/contact/' | url }}">Contact</a></p>
+<p class="fine-print">Investments are subject to investment risks, including possible loss of the principal amount invested. Commodity trading involves substantial risk of loss. This information is neither an offer to buy or sell any securities nor a solicitation of an offer to buy or sell interests or shares in any fund or strategy. No assurance may be given that the strategies’ investment objectives will be achieved.</p>

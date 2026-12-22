@@ -1,4 +1,4 @@
-<div id="hero" class="hero-image hero-image-setheight hero-image--static-header" style="background-image: url('{{ heroImage | url }}')" role="img" aria-label="{{ heroImageAlt | default('') | e }}">
+<div id="hero" class="hero-image hero-image-setheight hero-image--static-header{% if heroImageClass %} {{ heroImageClass }}{% endif %}" style="background-image: url('{{ heroImage | url }}')" role="img" aria-label="{{ heroImageAlt | default('') | e }}">
   <div class="container">
     <div class="hero-text">
       {% if heroEyebrow %}<span class="hero-section">{{ heroEyebrow }}</span>{% endif %}

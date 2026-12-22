@@ -7,10 +7,10 @@ eleventyNavigation:
   order: 2
 heroClass: hero--center
 heroImage: /assets/img/about-chairs.avif
-heroImageAlt: Conference chairs in a Windham meeting room.
+heroImageAlt: Chairs around a conference table.
 heroEyebrow: Firm
 heroTitle: About Us
-heroLead: Windham combines investment management, portfolio solutions technology through Windham Labs, and affiliated advisory capabilities, with a longstanding focus on risk-based research.
+heroLead: Throughout its history, Windham has focused on risk-based research.
 postHeroStrip:
   image: /assets/img/kevin-bhagat-461952-unsplash.jpg
   title: About Windham
@@ -20,13 +20,18 @@ postHeroStrip:
   buttonHref: /strategies/
 ---
 
-Throughout its history, Windham has focused on risk-based research. Its principals are widely respected for contributions to finance literature, leadership roles in research organizations, affiliations with academic institutions, and membership on advisory and editorial boards.
+Windham’s principals are well known and widely respected throughout the world for their contributions to finance literature, their leadership roles in prestigious research organizations, their affiliations with distinguished academic institutions, and their membership in numerous advisory and editorial boards.
+
+## Leadership
+
+<div class="leader-grid">
+<a class="leader" href="{{ '/mark-kritzman/' | url }}"><img src="{{ '/assets/img/mark-kritzman.jpg' | url }}" width="88" height="88" loading="lazy" decoding="async" alt=""><span><span class="leader__name">Mark Kritzman, CFA</span><span class="leader__role">Founder &amp; Chief Executive Officer</span></span></a>
+<a class="leader" href="{{ '/cel-kulasekaran/' | url }}"><img src="{{ '/assets/img/cel-kulasekaran.jpg' | url }}" width="88" height="88" loading="lazy" decoding="async" alt=""><span><span class="leader__name">Cel Kulasekaran</span><span class="leader__role">Managing Partner</span></span></a>
+</div>
 
 ## 30+ years of excellence
 
-Windham remains committed to advancing the science and practice of investment management, striving to deliver strong products and high-quality service.
-
-### Timeline
+Windham remains fully committed to continuing its legacy of advancing the science and practice of investment management. We strive to deliver the best products and highest quality service to our valued clients.
 
 <div class="process-steps">
 
@@ -38,11 +43,12 @@ Windham is founded in New York City.
 
 </div>
 
+<div class="process-step">
+
+#### 2004
+
+Windham Labs is founded to provide investment technology and research to sophisticated investors.
+
 </div>
 
-### Leadership bios
-
-<ul>
-<li><a href="{{ '/mark-kritzman/' | url }}">Mark Kritzman</a>, Founder &amp; Chief Executive Officer</li>
-<li><a href="{{ '/cel-kulasekaran/' | url }}">Cel Kulasekaran</a>, Managing Partner</li>
-</ul>
+</div>

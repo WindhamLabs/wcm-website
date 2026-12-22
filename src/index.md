@@ -7,7 +7,7 @@ heroTitle: Innovators in Risk-based Investment Solutions
 heroLead: >-
   Windham Capital Management is an asset management firm that provides risk-based investment models to institutional investors, financial advisors, and private clients. Windham seeks to manage portfolio risk while growing and protecting client capital.
 heroImage: /assets/img/hero-boston.jpeg
-heroImageAlt: Aerial photograph of downtown Boston across the harbor at dusk.
+heroImageAlt: Glass office towers reflecting the sky.
 heroLayout: fullscreen
 ---
 
@@ -17,7 +17,7 @@ heroLayout: fullscreen
       <div class="col-12 col-md-6 offset-md-6">
         <h2 class="text-primary text-capitalize">About Windham</h2>
         <p>Founded in 1988, Windham is widely known for its pioneering research and its impact on the way institutional investors manage assets. Windham provides investment management for institutional investors, intermediaries, and private clients.</p>
-        <p>Armed with innovative research and proprietary risk management, Windham creates and manages portfolios designed to increase the probability of investment success in both resilient and fragile markets. Key inputs are Windham’s proprietary risk measures, which measure risk concentration and statistical similarity to past episodes of market weakness.</p>
+        <p>Armed with innovative research and proprietary risk management, Windham creates and manages portfolios designed to increase the probability of investment success in both resilient and fragile markets. Key inputs to this process are Windham’s proprietary risk measures, which measure risk concentration and statistical similarity to past episodes of market weakness.</p>
         <a class="button" href="{{ '/about/' | url }}">About us</a>
       </div>
     </div>
@@ -27,7 +27,7 @@ heroLayout: fullscreen
 <div class="container pt-8 pb-8 pb-md-14 pt-md-14">
   <div class="row justify-content-start">
     <div class="col-12">
-      <h2 class="text-center mb-3">Investment solutions</h2>
+      <h2 class="text-center mb-3">Investment solutions to meet your needs</h2>
     </div>
     <div class="col-12 col-md-4 mb-1">
       <div class="service service-summary">
@@ -47,7 +47,7 @@ heroLayout: fullscreen
         </div>
         <div class="service-content">
           <h2 class="service-title"><a href="{{ '/esg-risk-scaling/' | url }}">ESG Risk-Scaling Portfolios</a></h2>
-          <p>Designed to deliver risk-managed solutions aligned with sustainability preferences, with disciplined risk scaling as conditions change.</p>
+          <p>Windham’s ESG Risk-Scaling Portfolios are designed to deliver risk-managed solutions for sustainable investing.</p>
         </div>
       </div>
     </div>
@@ -58,7 +58,7 @@ heroLayout: fullscreen
         </div>
         <div class="service-content">
           <h2 class="service-title"><a href="{{ '/liquid-private-equity/' | url }}">Liquid Private Equity Portfolio</a></h2>
-          <p>Uses the State Street Private Equity Index to construct a portfolio of liquid assets oriented around private-equity-linked sector exposures while preserving liquidity.</p>
+          <p>Windham’s Liquid Private Equity Portfolio uses the State Street Private Equity Index to construct a portfolio of liquid assets based on the sector exposures of private equity funds.</p>
         </div>
       </div>
     </div>
@@ -69,7 +69,7 @@ heroLayout: fullscreen
         </div>
         <div class="service-content">
           <h2 class="service-title"><a href="{{ '/strategic/' | url }}">Strategic Portfolios</a></h2>
-          <p>Offer a stable risk profile by investing efficiently in a wide range of global assets, built for efficient diversification in a core sleeve.</p>
+          <p>Windham’s Strategic Portfolios offer a stable risk profile by investing efficiently in a wide range of global assets.</p>
         </div>
       </div>
     </div>
@@ -80,7 +80,7 @@ heroLayout: fullscreen
         </div>
         <div class="service-content">
           <h2 class="service-title"><a href="{{ '/tactical/' | url }}">Tactical Portfolios</a></h2>
-          <p>Adjust exposure to growth and defensive assets based on proprietary signals of risk concentration and fragile market conditions.</p>
+          <p>Windham’s Tactical Portfolios adjust exposure to growth and defensive assets based on proprietary signals of risk concentration and threatening market conditions.</p>
         </div>
       </div>
     </div>
@@ -91,7 +91,7 @@ heroLayout: fullscreen
         </div>
         <div class="service-content">
           <h2 class="service-title"><a href="{{ '/risk-premia/' | url }}">Risk Premia</a></h2>
-          <p>Seek to capture systematic sources of return associated with global risk factors while preserving market neutrality.</p>
+          <p>Windham’s Risk Premia strategies seek to capture systematic sources of return associated with global risk factors while preserving market neutrality.</p>
         </div>
       </div>
     </div>
@@ -102,7 +102,7 @@ heroLayout: fullscreen
         </div>
         <div class="service-content">
           <h2 class="service-title"><a href="{{ '/customized-strategies/' | url }}">Customized Strategies</a></h2>
-          <p>Specialized portfolio solutions addressing embedded risk exposures, individual investment goals, and distinct risk preferences.</p>
+          <p>Windham offers specialized portfolio solutions to address client-specific factors such as embedded risk exposures, individual investment goals, and distinct risk preferences.</p>
         </div>
       </div>
     </div>
@@ -116,8 +116,7 @@ heroLayout: fullscreen
   <div class="container pt-8 pb-8 pb-md-12 pt-md-12">
     <div class="row justify-content-center">
       <div class="col-12 col-md-8 text-center text-white page-home__closing-strip">
-        <h2>Our difference</h2>
-        <p>Windham remains committed to advancing the science and practice of investment management, with a longstanding focus on risk-based research and portfolios designed for resilient and fragile markets.</p>
+        <h2>Contact</h2>
         <p class="mb-1"><strong>{{ metadata.addressLine1 }}</strong><br>
         {{ metadata.addressLine2 }}<br>
         <a href="tel:+16174193900">{{ metadata.phone }}</a><br>

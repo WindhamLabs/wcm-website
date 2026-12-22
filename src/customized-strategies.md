@@ -10,31 +10,30 @@ eleventyNavigation:
 heroEyebrow: Strategies
 heroTitle: Customized<br>Strategies
 heroLead: >-
-  Tailored constructions for exposures, objectives, and risk preferences uncovered through disciplined discovery, not one-size sleeves.
+  Windham offers specialized portfolio solutions to address client-specific factors such as embedded risk exposures, individual investment goals, and distinct risk preferences.
+ctaName: Customized Strategies
 ---
 
 <div class="strategy-showcase strategy-showcase--flip">
 
 <figure class="strategy-showcase__figure">
-<img src="{{ '/assets/img/customized-icon.png' | url }}" width="300" height="267" loading="lazy" decoding="async" alt="Illustration of tailored portfolio construction.">
+<img src="{{ '/assets/img/customized-icon.png' | url }}" width="300" height="267" loading="lazy" decoding="async" alt="">
 </figure>
 
 <div class="strategy-showcase__intro">
 
-Not all investors share the same objectives or tolerate identical risk budgets, and legacy portfolios often bundle exposures stakeholders prefer to diversify, hedge, or replace methodically.
+Not all investors have the same goals or tolerance for risk. Moreover, many investors own assets that expose them to risks they would like to diversify or hedge. Windham’s sophisticated portfolio construction process allows us to design customized portfolios tailored to meet the unique needs of our clients.
 
 </div>
 
 </div>
 
-## Portfolio solutions aligned to how you actually invest.
+## Invest in portfolio solutions that meet your unique needs.
 
-Windham offers specialized portfolio construction that can emphasize:
+Windham offers specialized portfolio solutions to address client-specific factors:
 
-- **Embedded exposures** needing completion or gradual unwind  
-- **Investment goals** spanning return aspirations, liquidity needs, stewardship themes, and legacy positions  
-- **Risk preferences** that shape downside tolerances and implementation choices  
-
-<h2 style="margin-top:2rem">Start a customized portfolio conversation</h2>
-
-<p><a class="btn btn--primary" href="{{ '/contact/' | url }}">Contact</a></p>
+<div class="risk-tags">
+<span>Embedded risk exposures</span>
+<span>Individual investment goals</span>
+<span>Distinct risk preferences</span>
+</div>

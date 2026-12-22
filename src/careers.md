@@ -7,13 +7,11 @@ eleventyNavigation:
   order: 60
 heroClass: hero--center
 heroImage: /assets/img/careers-img.avif
-heroImageAlt: Windham teammates collaborating in the office environment.
+heroImageAlt: Colleagues meeting in a glass-walled conference room.
 heroEyebrow: Join us
 heroTitle: Careers
 heroLead: >-
-  Windham looks for curious, outcomes-driven teammates who thrive in multi-disciplinary investment and technology environments.
+  At Windham, we are always looking for inquisitive, outcome-driven, and talented people to join our team.
 ---
 
-At Windham, we welcome inquisitive, outcome-driven teammates across research, portfolio implementation, technology, operations, compliance, marketing, finance, human resources, and client experience.
-
-Specific openings are communicated when available. To express interest, email [{{ metadata.email }}](mailto:{{ metadata.email }}) with a résumé and cover note describing the role family you are targeting.
+To be considered for current or future openings, send your résumé to [{{ metadata.email }}](mailto:{{ metadata.email }}?subject=Careers) with a short note about the work that interests you.

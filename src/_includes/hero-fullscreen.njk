@@ -1,4 +1,4 @@
-<div class="hero-image hero-image-fullscreen" style="background-image: url('{{ heroImage | url }}');" role="img" aria-label="{{ heroImageAlt | default('') | e }}">
+<div class="hero-image hero-image-fullscreen{% if heroImageClass %} {{ heroImageClass }}{% endif %}" style="background-image: url('{{ heroImage | url }}');" role="img" aria-label="{{ heroImageAlt | default('') | e }}">
   <div class="container">
     <div class="hero-text">
       {% if heroEyebrow %}<span class="hero-section">{{ heroEyebrow }}</span>{% endif %}

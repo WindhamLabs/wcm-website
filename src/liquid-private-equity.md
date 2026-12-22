@@ -10,41 +10,40 @@ eleventyNavigation:
 heroEyebrow: Strategies
 heroTitle: Liquid Private Equity<br>Portfolio
 heroLead: >-
-  Pursue exposures informed by private equity sector tilts, with daily liquidity executed through diversified public ETFs.
+  Built to capture a component of the private equity risk premium while preserving liquidity.
+ctaName: Liquid Private Equity Portfolio
 ---
 
 <div class="strategy-showcase">
 
 <figure class="strategy-showcase__figure">
-<img src="{{ '/assets/img/liquid-pe-icon.png' | url }}" width="320" height="290" loading="lazy" decoding="async" alt="Illustration of liquid private-equity-style sector mapping.">
+<img src="{{ '/assets/img/liquid-pe-icon.png' | url }}" width="320" height="290" loading="lazy" decoding="async" alt="">
 </figure>
 
 <div class="strategy-showcase__intro">
 
-Windham’s Liquid Private Equity Portfolio seeks to match sector exposures characteristic of private equity funds by allocating to public equity sector ETFs. Allocations stem from measuring co‑movement between the State Street Private Equity Index and public equity sectors.
+Windham’s Liquid Private Equity Portfolio seeks to match the sector exposures of private equity funds by allocating to public equity sector ETFs. These allocations are determined by measuring the co-movement of the State Street Private Equity Index with public equity sectors.
 
 </div>
 
 </div>
 
-## Capture a meaningful component of the private equity premium while preserving liquidity.
+## Windham’s Liquid Private Equity Portfolio can be deployed in several ways.
 
-The portfolio can complement an allocator’s toolkit:
+- Serve as a private equity substitute for investors who require liquidity.
+- Deliver competitive returns.
+- Hold capital that has been committed to private equity funds but has not yet been called.
+- Gain exposure to an important source of private equity returns while waiting for the opportunity to invest directly in private equity funds.
 
-- Substitute‑like exposure for constrained liquidity budgets.
-- Competitive return potential disciplined by the stated mandate.
-- A holding sleeve for commitments not yet called.
-- Liquid exposure aligned with PE sector dynamics while underwriting direct allocations.
+## Investment process
 
-### Investment process
-
-<div class="process-steps">
+<div class="process-steps process-steps--3">
 
 <div class="process-step">
 
 #### Measure
 
-Measure co‑movement between the State Street Private Equity Index and sector ETFs to infer exposures.
+Measure the co-movement of the State Street Private Equity Index with public equity sectors to determine the sector exposures.
 
 </div>
 
@@ -52,7 +51,7 @@ Measure co‑movement between the State Street Private Equity Index and sector E
 
 #### Map
 
-Map those exposures onto forward‑looking return estimates aligned with Windham’s process.
+Map these sector exposures onto estimates of expected return.
 
 </div>
 
@@ -60,12 +59,8 @@ Map those exposures onto forward‑looking return estimates aligned with Windham
 
 #### Optimize
 
-Optimize sector weights to assemble an efficient portfolio consistent with feasibility and liquidity constraints.
+Optimize to determine efficient allocation to public equity sectors.
 
 </div>
 
 </div>
-
-<h2 style="margin-top:2rem">Learn more about Liquid Private Equity</h2>
-
-<p><a class="btn btn--primary" href="{{ '/contact/' | url }}">Contact</a></p>

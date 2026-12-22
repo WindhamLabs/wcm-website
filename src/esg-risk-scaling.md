@@ -10,18 +10,19 @@ eleventyNavigation:
 heroEyebrow: Strategies
 heroTitle: ESG Risk‑Scaling<br>Portfolios
 heroLead: >-
-  Sustainability preferences are reshaping portfolios. Windham applies its risk‑scaling toolkit to global ESG assets, seeking protection in deep drawdowns while remaining competitive in calmer regimes.
+  Windham’s ESG Risk-Scaling Portfolios are designed to deliver risk-managed solutions for sustainable investing.
+ctaName: ESG Risk-Scaling Portfolios
 ---
 
 <div class="strategy-showcase strategy-showcase--flip">
 
 <figure class="strategy-showcase__figure">
-<img src="{{ '/assets/img/esg-risk-scaling-icon.png' | url }}" width="320" height="304" loading="lazy" decoding="async" alt="Illustration of ESG-oriented risk scaling across market environments.">
+<img src="{{ '/assets/img/esg-risk-scaling-icon.png' | url }}" width="320" height="304" loading="lazy" decoding="async" alt="">
 </figure>
 
 <div class="strategy-showcase__intro">
 
-Windham recognizes the shift to sustainable investing and has developed strategies that apply its risk‑scaling process to ESG assets. Windham’s ESG Risk‑Scaling Portfolios are designed to deliver meaningful protection during significant market drawdowns while remaining competitive when conditions are less adverse.
+Windham recognizes the shift to sustainable investing and has developed strategies that apply its risk scaling process to ESG assets. Windham’s ESG Risk-Scaling Portfolios are designed to deliver meaningful protection to an ESG oriented portfolio during significant market drawdowns while providing competitive returns in less adverse environments.
 
 </div>
 
@@ -29,9 +30,9 @@ Windham recognizes the shift to sustainable investing and has developed strategi
 
 ## Invest responsibly with dynamic risk control.
 
-The portfolios shift among three components allocated to global ESG assets, each calibrated for fragile, neutral, or resilient risk environments.
+The ESG portfolios shift among three components that are allocated to global ESG assets. Each component is designed to deliver optimal performance for a fragile, neutral, or resilient risk environment.
 
-### Investment process
+## Investment process
 
 <div class="process-steps">
 
@@ -39,7 +40,7 @@ The portfolios shift among three components allocated to global ESG assets, each
 
 #### Select
 
-Select eligible ETFs based on third‑party sustainability ratings, liquidity, and performance criteria.
+Select eligible ETFs based on third-party sustainability ratings, liquidity, and performance criteria.
 
 </div>
 
@@ -47,7 +48,7 @@ Select eligible ETFs based on third‑party sustainability ratings, liquidity, a
 
 #### Construct
 
-Construct a blend of the ESG growth component and defensive component tailored to each risk environment.
+Construct a blend of the ESG growth component and the defensive component that is specifically designed for each risk environment.
 
 </div>
 
@@ -55,7 +56,7 @@ Construct a blend of the ESG growth component and defensive component tailored t
 
 #### Identify
 
-Identify risk environments using proprietary signals of risk concentration and fragile market conditions.
+Identify risk environments based on proprietary signals of risk concentration and threatening market conditions.
 
 </div>
 
@@ -63,34 +64,12 @@ Identify risk environments using proprietary signals of risk concentration and f
 
 #### Monitor
 
-Monitor signals to identify transitions between regimes and rebalance when a transition occurs.
+Monitor risk signals to identify transition points from one risk environment to another and rebalance to the target allocation when a transition occurs.
 
 </div>
 
 </div>
 
-## Risk environments
+{% include "risk-environments.md" %}
 
-### Fragile
-
-Conditions that historically coincided with significant drawdowns in growth assets and elevated risk concentration.
-
-### Neutral
-
-Conditions associated with average returns and risk dispersed across factors.
-
-### Resilient
-
-Conditions associated with above‑average growth returns with risk dispersed across many unrelated drivers.
-
-### Risk concentration
-
-Windham measures risk concentration with the Absorption Ratio: the fraction of variability across equity sector returns explained by a tight group of underlying factors.
-
-### Risk similarity
-
-Windham measures similarity to historically threatening regimes using statistical distance, considering both return magnitudes and co‑occurrence.
-
-<h2 style="margin-top:2rem">Discuss ESG risk‑scaling with our team</h2>
-
-<p><a class="btn btn--primary" href="{{ '/contact/' | url }}">Contact</a></p>
+{% include "risk-signals.md" %}

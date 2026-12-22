@@ -7,10 +7,8 @@ eleventyNavigation:
   order: 3
 heroClass: hero--strategies-hub
 heroTitle: Investment solutions to meet your needs
-heroLead: Windham offers strategies spanning multi-horizon risk management, ESG-aware risk scaling, liquid private-equity-aligned portfolios, strategic and tactical allocations, diversified risk premia, and bespoke client solutions.
+description: "Windham’s risk-based investment strategies: Multi-Horizon, ESG Risk-Scaling, Liquid Private Equity, Strategic, Tactical, Risk Premia, and Customized Strategies."
 ---
-
-<p class="section-label">Investment solutions</p>
 
 <div class="card-grid card-grid--3">
 
@@ -20,7 +18,7 @@ heroLead: Windham offers strategies spanning multi-horizon risk management, ESG-
 </div>
 <div class="card__body">
 <h3>Multi-Horizon Portfolios</h3>
-<p>Manage risks that arise suddenly alongside those that emerge slowly over many years, built with an eye toward both shocks and secular drifts.</p>
+<p>Windham’s Multi-Horizon Portfolios rely on pioneering technology to manage risks that arise suddenly as well as those that emerge slowly over many years.</p>
 <a class="btn btn--primary" href="{{ '/multi-horizon/' | url }}">Learn more</a>
 </div>
 </div>
@@ -31,7 +29,7 @@ heroLead: Windham offers strategies spanning multi-horizon risk management, ESG-
 </div>
 <div class="card__body">
 <h3>ESG Risk-Scaling Portfolios</h3>
-<p>Risk-managed solutions for sustainable-oriented investing, with dynamic exposures across fragile, neutral, and resilient environments.</p>
+<p>Windham’s ESG Risk-Scaling Portfolios are designed to deliver risk-managed solutions for sustainable investing.</p>
 <a class="btn btn--primary" href="{{ '/esg-risk-scaling/' | url }}">Learn more</a>
 </div>
 </div>
@@ -42,7 +40,7 @@ heroLead: Windham offers strategies spanning multi-horizon risk management, ESG-
 </div>
 <div class="card__body">
 <h3>Liquid Private Equity Portfolio</h3>
-<p>Uses the State Street Private Equity Index to map sector exposures commonly associated with private equity while preserving liquidity.</p>
+<p>Windham’s Liquid Private Equity Portfolio uses the State Street Private Equity Index to construct a portfolio of liquid assets based on the sector exposures of private equity funds.</p>
 <a class="btn btn--primary" href="{{ '/liquid-private-equity/' | url }}">Learn more</a>
 </div>
 </div>
@@ -53,7 +51,7 @@ heroLead: Windham offers strategies spanning multi-horizon risk management, ESG-
 </div>
 <div class="card__body">
 <h3>Strategic Portfolios</h3>
-<p>Stable risk profiles and efficient diversification across global assets, with tilts toward defensiveness when signals indicate fragility.</p>
+<p>Windham’s Strategic Portfolios offer a stable risk profile by investing efficiently in a wide range of global assets.</p>
 <a class="btn btn--primary" href="{{ '/strategic/' | url }}">Learn more</a>
 </div>
 </div>
@@ -64,7 +62,7 @@ heroLead: Windham offers strategies spanning multi-horizon risk management, ESG-
 </div>
 <div class="card__body">
 <h3>Tactical Portfolios</h3>
-<p>Participate in global return opportunities while shifting between growth and defensive sleeves as risk environments evolve.</p>
+<p>Windham’s Tactical Portfolios adjust exposure to growth and defensive assets based on proprietary signals of risk concentration and threatening market conditions.</p>
 <a class="btn btn--primary" href="{{ '/tactical/' | url }}">Learn more</a>
 </div>
 </div>
@@ -75,7 +73,7 @@ heroLead: Windham offers strategies spanning multi-horizon risk management, ESG-
 </div>
 <div class="card__body">
 <h3>Risk Premia</h3>
-<p>Target systematic return sources across global factors while maintaining market neutrality across equities, rates, currencies, and commodities.</p>
+<p>Windham’s Risk Premia strategies seek to capture systematic sources of return associated with global risk factors while preserving market neutrality.</p>
 <a class="btn btn--primary" href="{{ '/risk-premia/' | url }}">Learn more</a>
 </div>
 </div>
@@ -86,7 +84,7 @@ heroLead: Windham offers strategies spanning multi-horizon risk management, ESG-
 </div>
 <div class="card__body">
 <h3>Customized Strategies</h3>
-<p>Tailored implementations for embedded exposures, unique objectives, and client-specific risk preferences.</p>
+<p>Windham offers specialized portfolio solutions to address client-specific factors such as embedded risk exposures, individual investment goals, and distinct risk preferences.</p>
 <a class="btn btn--primary" href="{{ '/customized-strategies/' | url }}">Learn more</a>
 </div>
 </div>

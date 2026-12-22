@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
 
-# Update sitemap URL after you connect your custom domain on GitHub Pages.
-# Example: https://windhamcapital.com/sitemap.xml
-# Sitemap: https://your-site.example/sitemap.xml
+Sitemap: https://www.windhamcapital.com/sitemap.xml

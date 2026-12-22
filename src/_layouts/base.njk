@@ -79,6 +79,7 @@
       <div id="content-start" class="container pt-4 pt-md-10 pb-4 pb-md-10">
         <article class="content wcm-prose">
           {{ content | safe }}
+          {% if ctaName %}{% include "strategy-cta.njk" %}{% endif %}
         </article>
       </div>
       {% endif %}

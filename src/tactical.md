@@ -10,26 +10,25 @@ eleventyNavigation:
 heroEyebrow: Strategies
 heroTitle: Tactical<br>Portfolios
 heroLead: >-
-  Dynamic allocations between global growth and defensive assets as risk environments migrate from fragile to resilient.
+  Windham’s Tactical Portfolios adjust exposure to growth and defensive assets based on proprietary signals of risk concentration and threatening market conditions.
+ctaName: Tactical Portfolios
 ---
 
 <div class="strategy-showcase strategy-showcase--flip">
 
 <figure class="strategy-showcase__figure">
-<img src="{{ '/assets/img/tactical-icon.png' | url }}" width="320" height="293" loading="lazy" decoding="async" alt="Illustration of tactical growth and defensive allocation design.">
+<img src="{{ '/assets/img/tactical-icon.png' | url }}" width="320" height="293" loading="lazy" decoding="async" alt="">
 </figure>
 
 <div class="strategy-showcase__intro">
 
-Windham’s Tactical Portfolios aim to reduce drawdown severity in adverse markets while preserving participation in constructive environments, shifting exposures as signals evolve.
+Windham’s Tactical Portfolios are built to deliver meaningful protection during significant market drawdowns while providing competitive returns in less adverse environments. Windham dynamically allocates across global equity and fixed income assets to deliver optimal performance for a fragile, neutral, or resilient risk environment.
 
 </div>
 
 </div>
 
-## Participate globally with disciplined risk control.
-
-Tactical sleeves adjust growth versus defensive allocations using proprietary assessments of concentration and statistical similarity to historical stress regimes.
+## Participate in global return opportunities with dynamic risk control.
 
 ### Investment process
 
@@ -39,7 +38,7 @@ Tactical sleeves adjust growth versus defensive allocations using proprietary as
 
 #### Select
 
-Select ETFs expressing major global risk factors.
+Select ETFs that offer exposure to significant global risk factors.
 
 </div>
 
@@ -47,7 +46,7 @@ Select ETFs expressing major global risk factors.
 
 #### Construct
 
-Construct efficient blends for fragile, neutral, and resilient environments.
+Construct efficient combinations of ETFs for fragile, neutral, and resilient risk environments.
 
 </div>
 
@@ -55,7 +54,7 @@ Construct efficient blends for fragile, neutral, and resilient environments.
 
 #### Identify
 
-Classify the prevailing environment with Windham’s risk signals.
+Identify risk environments based on proprietary signals of risk concentration and threatening market conditions.
 
 </div>
 
@@ -63,22 +62,12 @@ Classify the prevailing environment with Windham’s risk signals.
 
 #### Monitor
 
-Monitor transitions and rebalance when environments change.
+Monitor risk signals to identify transition points from one risk environment to another and rebalance to the target allocation when a transition occurs.
 
 </div>
 
 </div>
 
-### Risk environments
+{% include "risk-environments.md" %}
 
-**Fragile:** drawdown‑prone episodes with concentrated risk.  
-**Neutral:** average growth outcomes with moderate factor overlap.  
-**Resilient:** constructive growth episodes with diffuse risk sources.
-
-### Risk signals
-
-See sister strategies for detail on the Absorption Ratio (concentration) and statistical distance metrics (similarity to historical stress).
-
-<h2 style="margin-top:2rem">Explore Tactical portfolios</h2>
-
-<p><a class="btn btn--primary" href="{{ '/contact/' | url }}">Contact</a></p>
+{% include "risk-signals.md" %}
