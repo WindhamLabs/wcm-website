@@ -11,18 +11,23 @@ heroImageAlt: Glass office towers reflecting the sky.
 heroLayout: fullscreen
 ---
 
-<div id="content-start" class="strip bg-cover bg-position-top bg-overlay" style="background-image: url('{{ '/assets/img/kevin-bhagat-461952-unsplash.jpg' | url }}');">
-  <div class="container pt-17 pb-17">
-    <div class="row">
-      <div class="col-12 col-md-6 offset-md-6">
-        <h2 class="text-primary text-capitalize">About Windham</h2>
+<section id="content-start" class="home-about" aria-labelledby="home-about-title">
+  <div class="container pt-8 pb-8 pt-md-12 pb-md-12">
+    <div class="row align-items-center">
+      <div class="col-12 col-lg-6">
+        <h2 id="home-about-title" class="text-primary">About Windham</h2>
         <p>Founded in 1988, Windham is widely known for its pioneering research and its impact on the way institutional investors manage assets. Windham provides investment management for institutional investors, intermediaries, and private clients.</p>
         <p>Armed with innovative research and proprietary risk management, Windham creates and manages portfolios designed to increase the probability of investment success in both resilient and fragile markets. Key inputs to this process are Windham’s proprietary risk measures, which measure risk concentration and statistical similarity to past episodes of market weakness.</p>
         <a class="button" href="{{ '/about/' | url }}">About us</a>
       </div>
+      <div class="col-12 col-lg-6 mt-4 mt-lg-0">
+        <figure class="home-about__photo">
+          <img src="{{ '/assets/img/about-lobby.avif' | url }}" width="1548" height="1196" loading="lazy" decoding="async" alt="Business people in silhouette in a bright office lobby, two of them shaking hands.">
+        </figure>
+      </div>
     </div>
   </div>
-</div>
+</section>
 
 <div class="container pt-8 pb-8 pb-md-14 pt-md-14">
   <div class="row justify-content-start">

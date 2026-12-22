@@ -12,7 +12,6 @@ heroEyebrow: Firm
 heroTitle: About Us
 heroLead: Throughout its history, Windham has focused on risk-based research.
 postHeroStrip:
-  image: /assets/img/kevin-bhagat-461952-unsplash.jpg
   title: About Windham
   html: >-
     Windham has three core businesses: its investment management business, which comprises its asset allocation, risk premia, liquid private equity, and risk-controlled ESG products; its portfolio solutions software business, which is distributed through <a href="https://www.windhamlabs.com/">Windham Labs</a>; and its investment advisory business through its affiliation with State Street Associates.
@@ -33,22 +32,4 @@ Windham’s principals are well known and widely respected throughout the world 
 
 Windham remains fully committed to continuing its legacy of advancing the science and practice of investment management. We strive to deliver the best products and highest quality service to our valued clients.
 
-<div class="process-steps">
-
-<div class="process-step">
-
-#### 1988
-
-Windham is founded in New York City.
-
-</div>
-
-<div class="process-step">
-
-#### 2004
-
-Windham Labs is founded to provide investment technology and research to sophisticated investors.
-
-</div>
-
-</div>
+{% include "history-timeline.njk" %}

@@ -1,0 +1,10 @@
+{#- The About page's timeline. Entries live in src/_data/history.json.
+    Markdown wraps this include, so its output must not contain a blank line. -#}
+<div class="history">
+<ol class="timeline">
+{%- for item in history %}
+<li class="timeline__item timeline__item--{{ item.kind | lower }}"><span class="timeline__year">{{ item.year }}</span><div class="timeline__body"><span class="timeline__kind">{{ item.kind }}</span><p class="timeline__text">{{ item.text | safe }}</p></div></li>
+{%- endfor %}
+</ol>
+<figure class="history__photo"><img src="{{ '/assets/img/new-york-city.avif' | url }}" width="924" height="1000" loading="lazy" decoding="async" alt="Midtown Manhattan from above, with the Empire State Building on the right."><figcaption>New York City, where Windham was founded in 1988.</figcaption></figure>
+</div>

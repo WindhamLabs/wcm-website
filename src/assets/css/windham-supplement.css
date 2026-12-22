@@ -271,33 +271,90 @@ body.page-home .section-banner.section-banner--skyline {
     }
 }
 
-body.page-home .home-about-split {
-    align-items: center;
+/* Home: "About Windham", text beside the live site's photograph. */
+.home-about {
+    background: var(--bg-elevated);
+    border-bottom: 1px solid var(--border);
 }
 
-@media (min-width: 800px) {
-    body.page-home .home-about-split {
-        gap: 2.25rem;
-    }
+.home-about h2 {
+    margin: 0 0 1rem;
 }
 
-body.page-home .home-about-split img {
+.home-about p {
+    max-width: 34rem;
+    margin: 0 0 1rem;
+    color: rgb(78, 78, 78);
+    font-family: var(--sans);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.home-about .button {
+    margin-top: 0.5rem;
+}
+
+.home-about__photo {
+    margin: 0;
+}
+
+.home-about__photo img {
     display: block;
     width: 100%;
     height: auto;
     border-radius: 2px;
+    box-shadow: var(--shadow);
 }
 
-body.page-home #main .strip.bg-overlay:not(.bg-primary) p {
+@media (min-width: 992px) {
+    .home-about__photo {
+        padding-left: 1.5rem;
+    }
+}
+
+/* About: the "About Windham" band under the hero. */
+.about-band {
+    background: var(--bg-elevated);
+    border-bottom: 1px solid var(--border);
+}
+
+.about-band__inner {
+    display: grid;
+    gap: 0.75rem 3rem;
+    width: 100%;
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 2.75rem 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .about-band__inner {
+        grid-template-columns: minmax(0, 15rem) minmax(0, 1fr);
+        padding-top: 3.5rem;
+        padding-bottom: 3.5rem;
+    }
+}
+
+.about-band__title {
+    margin: 0;
+    color: var(--accent);
+    font-size: 1.75rem;
+    line-height: 1.2;
+}
+
+.about-band__body p {
+    max-width: 44rem;
+    margin: 0 0 1.25rem;
     color: rgb(78, 78, 78);
     font-family: var(--sans);
-    font-size: 1rem;
-    line-height: 1.55;
-    margin: 0 0 1rem;
+    line-height: 1.65;
 }
 
-body.page-home #main .strip.bg-overlay:not(.bg-primary) p:last-of-type {
-    margin-bottom: 1.25rem;
+.about-band__body p a {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 2px;
 }
 
 body.page-home #main .page-home__closing-strip h2 {
@@ -674,4 +731,149 @@ body.page-home #main .page-home__closing-strip strong {
 
 .not-found .btn + .btn {
     margin-left: 0.75rem;
+}
+
+/*
+ * About: the timeline. Years sit left of a rail; a filled dot marks a firm
+ * milestone, an open dot an award. The photograph rides beside it on wide screens.
+ */
+.history {
+    display: grid;
+    gap: 2.25rem;
+    margin: 2.25rem 0 0;
+}
+
+@media (min-width: 900px) {
+    .history {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 17rem);
+        gap: 4rem;
+        align-items: start;
+    }
+}
+
+.wcm-prose .timeline {
+    --year: 4.5rem;
+    --gap: 2.75rem;
+    --rail: calc(var(--year) + var(--gap) / 2);
+    --dot: 0.75rem;
+    --dot-top: 0.55rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.wcm-prose .timeline__item {
+    position: relative;
+    display: grid;
+    grid-template-columns: var(--year) minmax(0, 1fr);
+    column-gap: var(--gap);
+    margin: 0;
+    padding: 0 0 1.75rem;
+}
+
+.wcm-prose .timeline__item:last-child {
+    padding-bottom: 0;
+}
+
+/* The rail runs from each dot down to the next one. */
+.timeline__item:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    left: calc(var(--rail) - 0.5px);
+    top: calc(var(--dot-top) + var(--dot));
+    bottom: calc(0px - var(--dot-top));
+    width: 1px;
+    background: var(--accent-border);
+}
+
+.timeline__item::before {
+    content: "";
+    position: absolute;
+    left: calc(var(--rail) - var(--dot) / 2);
+    top: var(--dot-top);
+    box-sizing: border-box;
+    width: var(--dot);
+    height: var(--dot);
+    border: 2px solid var(--accent);
+    border-radius: 50%;
+    background: var(--surface);
+}
+
+.timeline__item--firm::before {
+    background: var(--accent);
+}
+
+.timeline__year {
+    font-family: var(--font);
+    font-size: 1.85rem;
+    font-weight: 500;
+    line-height: 1;
+    font-variant-numeric: lining-nums tabular-nums;
+    color: var(--accent);
+    text-align: right;
+}
+
+.timeline__kind {
+    display: block;
+    font-family: var(--sans);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    line-height: 1.6;
+    text-transform: uppercase;
+    color: var(--accent-strong);
+}
+
+.timeline__item--award .timeline__kind {
+    color: var(--muted);
+}
+
+.wcm-prose .timeline__text {
+    margin: 0.15rem 0 0;
+    max-width: 36rem;
+    color: var(--text);
+    line-height: 1.55;
+}
+
+.history__photo {
+    margin: 0;
+}
+
+.history__photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 2px;
+}
+
+.history__photo figcaption {
+    margin-top: 0.6rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+@media (min-width: 900px) {
+    .history__photo {
+        position: sticky;
+        top: 1.5rem;
+    }
+}
+
+@media (max-width: 899px) {
+    .history__photo img {
+        aspect-ratio: 16 / 10;
+        object-fit: cover;
+        object-position: 50% 70%;
+    }
+}
+
+@media (max-width: 575px) {
+    .wcm-prose .timeline {
+        --year: 3.75rem;
+        --gap: 1.75rem;
+    }
+
+    .timeline__year {
+        font-size: 1.4rem;
+    }
 }

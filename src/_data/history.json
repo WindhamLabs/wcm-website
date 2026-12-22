@@ -1,0 +1,42 @@
+[
+    {
+        "year": "1988",
+        "kind": "Firm",
+        "text": "Windham is founded in New York City."
+    },
+    {
+        "year": "1993",
+        "kind": "Award",
+        "text": "Mark Kritzman wins a Graham and Dodd Scroll."
+    },
+    {
+        "year": "1997",
+        "kind": "Award",
+        "text": "Mark Kritzman wins the Research Prize from the Institute for Quantitative Investment Research."
+    },
+    {
+        "year": "2002",
+        "kind": "Award",
+        "text": "Mark Kritzman wins a second Graham and Dodd Scroll."
+    },
+    {
+        "year": "2004",
+        "kind": "Firm",
+        "text": "Windham Labs is founded, with Cel Kulasekaran as co-founder, to provide investment technology and research to sophisticated investors."
+    },
+    {
+        "year": "2012",
+        "kind": "Award",
+        "text": "Mark Kritzman wins the Roger F. Murray Prize from the Q-Group."
+    },
+    {
+        "year": "2013",
+        "kind": "Award",
+        "text": "Mark Kritzman wins the Peter L. Bernstein Award for Best Paper in an Institutional Investor Journal."
+    },
+    {
+        "year": "Today",
+        "kind": "Firm",
+        "text": "Windham works from Cambridge, Massachusetts, and continues to advance the science and practice of investment management."
+    }
+]
