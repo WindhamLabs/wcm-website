@@ -8,20 +8,16 @@ eleventyNavigation:
 heroClass: hero--center
 heroEyebrow: Connect
 heroTitle: Contact Windham
-heroLead: >-
-  Institutional investors, advisors, and consultants are welcome to reach the team regarding capabilities, mandates, documentation, or media inquiries.
 ---
 
 <div class="two-col">
 
 <div>
 
-Use the coordinates below, or email inquiries directly, to start a conversation. For privacy‑policy questions unrelated to advisory relationships, reach out through the dedicated mailbox noted on Windham’s **Privacy Policy** page.
-
 **Phone:** [{{ metadata.phone }}](tel:+16174193900)  
 **Email:** [{{ metadata.email }}](mailto:{{ metadata.email }})  
 
-**Professional network:** [Windham Labs]({{ metadata.windhamLabs }})  
+**Windham Labs:** [windhamlabs&#46;com]({{ metadata.windhamLabs }})  
 
 </div>
 
