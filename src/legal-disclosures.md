@@ -15,6 +15,4 @@ References to indices or benchmarks describe relative market measures over perio
 
 Potential investors should not rely on this Presentation to make decisions. Portfolio risk-management processes help monitor risk but do **not** imply low risk or limited losses. Portfolio positioning may change without notice. Windham does not provide individualized tax guidance; consult your tax advisers.
 
-Investors reviewing Windham filings should rely on disclosures such as the <a href="{{ '/files/windham-form-adv-part-2a.pdf' | url }}">Form&nbsp;ADV Part&nbsp;2A (PDF)</a> alongside other definitive offering materials supplied through official channels.
-
 To the fullest extent permitted by applicable law, Windham and its affiliates disclaim liability relating to omissions from, or statements contained in, this Presentation.

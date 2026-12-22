@@ -38,9 +38,6 @@ Use the coordinates below, or email inquiries directly, to start a conversation.
 <a class="btn btn--ghost" href="{{ metadata.linkedin }}" rel="noopener noreferrer">LinkedIn</a>
 </p>
 
-<p style="margin-top:1rem;font-size:0.95rem;color:var(--muted)">
-For regulatory PDFs, including Form&nbsp;ADV disclosures, please visit the footer link labelled <strong>Windham's Form&nbsp;ADV</strong> on any primary marketing page.</p>
-
 </div>
 
 </div>
